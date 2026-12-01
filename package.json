@@ -366,7 +366,7 @@
     "@types/jsdom": "^21.1.7",
     "@types/node": "^22.20.7",
     "@types/vscode": "^1.90.0",
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
     "jsdom": "^25.0.1",
     "ovsx": "^1.4.0",
