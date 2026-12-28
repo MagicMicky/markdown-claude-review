@@ -359,7 +359,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
     "highlight.js": "^11.13.0",
-    "markdown-it": "^15.1.0",
+    "markdown-it": "^15.2.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
